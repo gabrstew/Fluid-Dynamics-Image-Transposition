@@ -21,8 +21,13 @@ This application simulates a stylized fluid transition between a source image an
 
 ## Quick start
 
+Create and activate a virtual environment:
 
-Activate it:
+- Windows/macOS/Linux:
+
+```bash
+python -m venv .venv
+```
 
 - Windows PowerShell:
 
@@ -42,7 +47,7 @@ Activate it:
 source .venv/bin/activate
 ```
 
-### 3 Install dependencies
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
